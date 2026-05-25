@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Cache-Control" content="no-store" />
+    <title>Reglus.Co - Hoodie Lokal</title>
+    <link rel="stylesheet" href="assets/css/styles.css?v=20260521" />
+    <script src="assets/js/config.js?v=20260521"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <nav class="nav">
+        <a class="brand" href="index.html"
+          ><span class="brand-mark">RC</span
+          ><span data-store-name>Reglus.Co</span></a
+        >
+        <div class="links">
+          <a class="active" href="index.html">Home</a>
+          <a href="catalog.html">Katalog</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Kontak</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="container hero">
+        <div class="hero-copy">
+          <h1>Hoodie lokal yang siap dipakai tiap hari.</h1>
+          <p>
+            Drop fleece, zip, dan graphic hoodie dengan stok ready. Pilih
+            varian, isi alamat bertingkat, lalu checkout langsung ke WhatsApp.
+          </p>
+          <div class="hero-actions">
+            <a class="btn blue" href="catalog.html">Belanja Sekarang</a>
+            <a class="btn secondary" href="contact.html">Lihat Cara Bayar</a>
+          </div>
+          <div
+            class="info-band"
+            style="
+              margin-top: 16px;
+              grid-template-columns: repeat(3, minmax(0, 1fr));
+            "
+          >
+            <div class="info-item" style="border-radius: 10px">
+              <strong>COD</strong>
+              <div
+                class="muted"
+                style="
+                  color: rgba(255, 255, 255, 0.66);
+                  line-height: 1.4;
+                  font-size: 13px;
+                "
+              >
+                Bayar di tempat.
+              </div>
+            </div>
+            <div
+              class="info-item"
+              style="border-radius: 10px; border-top: 3px solid #2858ff"
+            >
+              <strong>Transfer Manual</strong>
+              <div
+                class="muted"
+                style="
+                  color: rgba(255, 255, 255, 0.66);
+                  line-height: 1.4;
+                  font-size: 13px;
+                "
+              >
+                Upload bukti saat checkout.
+              </div>
+            </div>
+            <div
+              class="info-item"
+              style="border-radius: 10px; border-top: 3px solid #00a36f"
+            >
+              <strong>Payment Link</strong>
+              <div
+                class="muted"
+                style="
+                  color: rgba(255, 255, 255, 0.66);
+                  line-height: 1.4;
+                  font-size: 13px;
+                "
+              >
+                Otomatis dari sistem.
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img
+            src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=1100&q=82"
+            alt="Model memakai hoodie lokal"
+          />
+          <div class="hero-stamp">COD, transfer manual, atau payment link.</div>
+        </div>
+      </section>
+      <section class="container">
+        <div class="section-title">
+          <h2>Drop Minggu Ini</h2>
+          <p>
+            Produk unggulan yang bisa langsung dipesan tanpa akun dan tanpa
+            checkout ribet.
+          </p>
+        </div>
+        <div id="featuredGrid" class="product-grid"></div>
+      </section>
+    </main>
+    <div id="orderModal" class="modal"></div>
+    <script src="assets/js/app.js?v=20260521"></script>
+    <script src="assets/js/order-modal.js?v=20260521"></script>
+    <!-- ══ CARA ORDER ══ -->
+<section class="container" style="padding-top:64px">
+  <div class="section-title">
+    <h2>Cara Order</h2>
+    <p>Pesan hoodie kamu dalam 4 langkah mudah — tanpa akun, tanpa ribet.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:32px">
+    <div style="background:#fff;border-radius:14px;padding:24px 20px;border:1px solid #e8e8e6;position:relative">
+      <div style="font-size:11px;font-weight:700;letter-spacing:2px;color:#aaa;margin-bottom:8px">01</div>
+      <div style="font-size:26px;margin-bottom:8px">👕</div>
+      <h3 style="font-size:15px;margin-bottom:6px">Pilih Produk</h3>
+      <p class="muted" style="font-size:13px">Cari di katalog, pilih warna & ukuran yang kamu mau.</p>
+    </div>
+    <div style="background:#fff;border-radius:14px;padding:24px 20px;border:1px solid #e8e8e6">
+      <div style="font-size:11px;font-weight:700;letter-spacing:2px;color:#aaa;margin-bottom:8px">02</div>
+      <div style="font-size:26px;margin-bottom:8px">📋</div>
+      <h3 style="font-size:15px;margin-bottom:6px">Isi Form</h3>
+      <p class="muted" style="font-size:13px">Masukkan nama, HP, dan alamat lengkap bertingkat.</p>
+    </div>
+    <div style="background:#fff;border-radius:14px;padding:24px 20px;border:1px solid #e8e8e6">
+      <div style="font-size:11px;font-weight:700;letter-spacing:2px;color:#aaa;margin-bottom:8px">03</div>
+      <div style="font-size:26px;margin-bottom:8px">💳</div>
+      <h3 style="font-size:15px;margin-bottom:6px">Pilih Bayar</h3>
+      <p class="muted" style="font-size:13px">COD, transfer manual, atau payment link.</p>
+    </div>
+    <div style="background:#fff;border-radius:14px;padding:24px 20px;border:1px solid #e8e8e6">
+      <div style="font-size:11px;font-weight:700;letter-spacing:2px;color:#aaa;margin-bottom:8px">04</div>
+      <div style="font-size:26px;margin-bottom:8px">💬</div>
+      <h3 style="font-size:15px;margin-bottom:6px">Kirim ke WA</h3>
+      <p class="muted" style="font-size:13px">Klik tombol — pesanan otomatis terkirim ke WhatsApp kami.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TESTIMONI ══ -->
+<section class="container" style="padding-top:56px">
+  <div class="section-title">
+    <h2>Kata Mereka</h2>
+    <p>Pembeli nyata, ulasan nyata.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:32px">
+    <div style="background:#fff;border-radius:14px;padding:22px;border:1px solid #e8e8e6">
+      <div style="color:#f59e0b;margin-bottom:10px">★★★★★</div>
+      <p class="muted" style="font-size:14px;line-height:1.6;margin-bottom:16px">"Kualitasnya bagus banget buat harga segini. Jahitannya rapi, bahan tebal. Udah pesen 2x dan ga kecewa."</p>
+      <div style="display:flex;align-items:center;gap:10px">
+        <div style="width:36px;height:36px;border-radius:50%;background:#000;color:#ccff00;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex-shrink:0">AR</div>
+        <div><strong style="font-size:13px">Andra R.</strong> <span style="background:#ccff00;color:#000;font-size:10px;font-weight:700;padding:2px 7px;border-radius:20px">Verified</span><br><span class="muted" style="font-size:12px">Bandung, Jawa Barat</span></div>
+      </div>
+    </div>
+    <div style="background:#fff;border-radius:14px;padding:22px;border:1px solid #e8e8e6">
+      <div style="color:#f59e0b;margin-bottom:10px">★★★★★</div>
+      <p class="muted" style="font-size:14px;line-height:1.6;margin-bottom:16px">"Ordernya gampang banget, langsung ke WA. Barang dateng cepet, sesuai foto. Recommended!"</p>
+      <div style="display:flex;align-items:center;gap:10px">
+        <div style="width:36px;height:36px;border-radius:50%;background:#000;color:#ccff00;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex-shrink:0">DF</div>
+        <div><strong style="font-size:13px">Difa F.</strong> <span style="background:#ccff00;color:#000;font-size:10px;font-weight:700;padding:2px 7px;border-radius:20px">Verified</span><br><span class="muted" style="font-size:12px">Surabaya, Jawa Timur</span></div>
+      </div>
+    </div>
+    <div style="background:#fff;border-radius:14px;padding:22px;border:1px solid #e8e8e6">
+      <div style="color:#f59e0b;margin-bottom:10px">★★★★☆</div>
+      <p class="muted" style="font-size:14px;line-height:1.6;margin-bottom:16px">"Bomber-nya kece, bahan lumayan tebal. Pengiriman agak 2 hari tapi worth it. Pasti balik lagi."</p>
+      <div style="display:flex;align-items:center;gap:10px">
+        <div style="width:36px;height:36px;border-radius:50%;background:#000;color:#ccff00;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex-shrink:0">RN</div>
+        <div><strong style="font-size:13px">Reza N.</strong> <span style="background:#ccff00;color:#000;font-size:10px;font-weight:700;padding:2px 7px;border-radius:20px">Verified</span><br><span class="muted" style="font-size:12px">Depok, Jawa Barat</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FAQ ══ -->
+<section class="container" style="padding-top:56px;padding-bottom:64px">
+  <div class="section-title">
+    <h2>FAQ</h2>
+    <p>Pertanyaan yang sering ditanya.</p>
+  </div>
+  <div id="faqList" style="display:flex;flex-direction:column;gap:10px;margin-top:28px">
+    <div class="faq-item" style="background:#fff;border-radius:12px;border:1px solid #e8e8e6;overflow:hidden">
+      <div class="faq-q" onclick="toggleFaq(this)" style="display:flex;justify-content:space-between;align-items:center;padding:18px 20px;cursor:pointer;font-weight:600;font-size:14px">Apakah bisa COD? <span class="faq-icon" style="font-size:18px;color:#999;transition:transform .2s">+</span></div>
+      <div class="faq-a" style="padding:0 20px;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;font-size:14px;color:#555;line-height:1.7">Bisa! Pilih metode COD saat checkout. Pastikan alamat kamu sesuai dan siap menerima paket ya.</div>
+    </div>
+    <div class="faq-item" style="background:#fff;border-radius:12px;border:1px solid #e8e8e6;overflow:hidden">
+      <div class="faq-q" onclick="toggleFaq(this)" style="display:flex;justify-content:space-between;align-items:center;padding:18px 20px;cursor:pointer;font-weight:600;font-size:14px">Berapa lama pengiriman? <span class="faq-icon" style="font-size:18px;color:#999;transition:transform .2s">+</span></div>
+      <div class="faq-a" style="padding:0 20px;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;font-size:14px;color:#555;line-height:1.7">Estimasi 2–5 hari kerja tergantung lokasi. Kamu akan dapat info resi dari kami via WhatsApp.</div>
+    </div>
+    <div class="faq-item" style="background:#fff;border-radius:12px;border:1px solid #e8e8e6;overflow:hidden">
+      <div class="faq-q" onclick="toggleFaq(this)" style="display:flex;justify-content:space-between;align-items:center;padding:18px 20px;cursor:pointer;font-weight:600;font-size:14px">Bisa tukar ukuran kalau salah? <span class="faq-icon" style="font-size:18px;color:#999;transition:transform .2s">+</span></div>
+      <div class="faq-a" style="padding:0 20px;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;font-size:14px;color:#555;line-height:1.7">Bisa, dengan syarat barang belum dipakai dan tag masih ada. Hubungi kami via WA dalam 2x24 jam setelah terima barang.</div>
+    </div>
+    <div class="faq-item" style="background:#fff;border-radius:12px;border:1px solid #e8e8e6;overflow:hidden">
+      <div class="faq-q" onclick="toggleFaq(this)" style="display:flex;justify-content:space-between;align-items:center;padding:18px 20px;cursor:pointer;font-weight:600;font-size:14px">Apakah stok selalu tersedia? <span class="faq-icon" style="font-size:18px;color:#999;transition:transform .2s">+</span></div>
+      <div class="faq-a" style="padding:0 20px;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;font-size:14px;color:#555;line-height:1.7">Stok terbatas dan bisa berubah sewaktu-waktu. Kalau produk habis, hubungi kami — mungkin ada restock!</div>
+    </div>
+    <div class="faq-item" style="background:#fff;border-radius:12px;border:1px solid #e8e8e6;overflow:hidden">
+      <div class="faq-q" onclick="toggleFaq(this)" style="display:flex;justify-content:space-between;align-items:center;padding:18px 20px;cursor:pointer;font-weight:600;font-size:14px">Ke mana saya transfer pembayaran? <span class="faq-icon" style="font-size:18px;color:#999;transition:transform .2s">+</span></div>
+      <div class="faq-a" style="padding:0 20px;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;font-size:14px;color:#555;line-height:1.7">Info rekening dikirim via WhatsApp setelah kamu submit form order. Upload bukti transfer di form checkout.</div>
+    </div>
+  </div>
+</section>
+
+<script>
+function toggleFaq(el) {
+  const item = el.parentElement;
+  const isOpen = item.classList.contains('faq-open');
+  document.querySelectorAll('.faq-item').forEach(i => {
+    i.classList.remove('faq-open');
+    i.querySelector('.faq-a').style.maxHeight = '0';
+    i.querySelector('.faq-a').style.padding = '0 20px';
+    i.querySelector('.faq-icon').style.transform = 'rotate(0deg)';
+  });
+  if (!isOpen) {
+    item.classList.add('faq-open');
+    item.querySelector('.faq-a').style.maxHeight = '200px';
+    item.querySelector('.faq-a').style.padding = '0 20px 18px';
+    item.querySelector('.faq-icon').style.transform = 'rotate(45deg)';
+  }
+}
+</script>
+<footer>
+      <div class="footer-inner">
+        <span>© <span id="year"></span> Reglus Co.</span
+        ><a data-wa-link href="#">WhatsApp Store</a>
+      </div>
+    </footer>
+  </body>
+</html>
